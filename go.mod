@@ -28,7 +28,7 @@ require (
 exclude github.com/imdario/mergo v1.0.0
 
 // The repository renamed from ThalesIgnite (and later ThalesGroup) to eclipse-keypont because the project was donated to the Eclipse Foundation.
-replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11 v1.6.8
+replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11/v2 v2.0.0
 
 require (
 	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.11-20260415201107-50325440f8f2.1 // indirect
@@ -130,6 +130,8 @@ require (
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/dylibso/observe-sdk/go v0.0.0-20240819160327-2d926c5d788a // indirect
 	github.com/ebitengine/purego v0.11.1 // indirect
+	github.com/eclipse-keypont/crypto11/v2 v2.0.2 // indirect
+	github.com/eclipse-keypont/pkcs11-go v1.4.2 // indirect
 	github.com/elliotchance/orderedmap v1.8.0 // indirect
 	github.com/emicklei/go-restful/v3 v3.13.0 // indirect
 	github.com/emirpasic/gods v1.18.1 // indirect
