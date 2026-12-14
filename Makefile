@@ -80,7 +80,7 @@ OCM ?= $(LOCALBIN)/ocm
 # renovate: datasource=github-tags depName=tools packageName=golang/tools
 FORMATTER_VERSION ?= v0.53.0
 # renovate: datasource=github-releases depName=golangci-lint packageName=golangci/golangci-lint
-LINTER_VERSION ?= v2.15.0
+LINTER_VERSION ?= v2.16.0
 # renovate: datasource=github-releases depName=open-component-model/ocm
 OCM_VERSION ?= 0.56.0
 
